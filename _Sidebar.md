@@ -1,6 +1,6 @@
 Modelo Conceptual
 
-* [Enunciado del Proyecto](Enunciado-del-proyecto)
+* [Enunciado del Proyecto](Enunciado del proyecto)
 * [Modelo Conceptual](Modelo-Conceptual)
 ----
 Análisis
