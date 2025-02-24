@@ -1,0 +1,19 @@
+| Código| Descripción | Rol| Usuario Funcional |
+|-------------|---------|--------||--------|
+| RFC-01| Los conductores deben poder iniciar sesión en la aplicación mediante la entrada de su número de cédula y una contraseña| Diego Gaitan| Estudiante|
+| RFC-02| El sistema debe validar las credenciales y permitir el acceso solo a usuarios autenticados con número de cédula y una contraseña| Diego Gaitan| Estudiante|
+| RFC-03| En caso de que el conductor ingrese incorrectamente las credenciales, la aplicación debe mostrar un mensaje de error y permitir un nuevo intento de acceso| Diego Gaitan| Estudiante|
+| RFC-04| Después de iniciar sesión en la aplicacion, el conductor puede seleccionar el vehículo, eligiendo la placa correspondiente | Diego Gaitan| Estudiante|
+| RFC-05| La aplicacion debe mostrar las placas de vehículos disponibles registrada en la base de datos | Diego Gaitan| Estudiante|
+| RFC-06| El conductor debe poder ver el estado de cada vehículo (disponible, en mantenimiento). | Diego Gaitan| Estudiante|
+| RFC-07| Después de que el conductor haya seleccionado el vehículo, la aplicación debe mostrar en la pantalla un check list basado en el tipo de vehículo| Diego Gaitan| Estudiante|
+| RFC-08| El check list debe incluir los siguientes ítems: Manual de fugas y derrames, Botiquín de primeros auxilios, Elementos de protección personal, Detalles de la carga transportada (tipo y cantidad de químico), Documentación vigente del vehiculo| Diego Gaitan| Estudiante|
+| RFC-09| El conductor debe marcar como “completado” o “no aplicable” cada ítem del check list| Diego Gaitan| Estudiante|
+| RFC-10| El sistema debe validar que todos los ítems del check list sean completados correctamente antes de permitir que el conductor proceda con el transporte| Diego Gaitan| Estudiante|
+| RFC-11| Si el conductor no cumple con los requisitos del check list, el sistema debe generar un mensaje de alerta y no permitir la asignación de tareas| Diego Gaitan| Estudiante|
+| RFC-12| El sistema debe mostrar las órdenes de transporte y las rutas asignadas al conductor, especificando los detalles de cada entrega| Diego Gaitan| Estudiante|
+| RFC-13| El conductor debe poder visualizar las direcciones de destino, el tipo de carga y cualquier instrucción adicional asociada a la entrega| Diego Gaitan| Estudiante|
+| RFC-14| El conductor debe tener la opción de registrar el estado de la entrega (por ejemplo, "en camino", "entregado", "cancelado").| Diego Gaitan| Estudiante|
+| RFC-15| Al completar las entregas, el conductor debe registrar el cierre de su jornada laboral dentro de la aplicación).| Diego Gaitan| Estudiante|
+
+
