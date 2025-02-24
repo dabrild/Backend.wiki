@@ -14,6 +14,5 @@
 | RFC-12| El sistema debe mostrar las órdenes de transporte y las rutas asignadas al conductor, especificando los detalles de cada entrega| Diego Gaitan| Estudiante|
 | RFC-13| El conductor debe poder visualizar las direcciones de destino, el tipo de carga y cualquier instrucción adicional asociada a la entrega| Diego Gaitan| Estudiante|
 | RFC-14| El conductor debe tener la opción de registrar el estado de la entrega (por ejemplo, "en camino", "entregado", "cancelado").| Diego Gaitan| Estudiante|
-| RFC-15| Al completar las entregas, el conductor debe registrar el cierre de su jornada laboral dentro de la aplicación).| Diego Gaitan| Estudiante|
-
-
+| RFC-15| Al completar las entregas, el conductor debe registrar el cierre de su jornada laboral dentro de la aplicación). Diego Gaitan| Estudiante|
+| RFC-16| El usuario administrador de la empresa deben poder acceder a un panel en la aplicacion donde puedan gestionar la flota de vehículos, conductores, y órdenes de transporte | Diego Gaitan| Estudiante|
