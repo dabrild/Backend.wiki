@@ -1,6 +1,6 @@
 Aplicación Móvil para Empresa de Transporte de Carga Química.
                                                                                  
-Aplicación móvil diseñada específicamente para optimizar la gestión y el control del transporte de carga química en la empresa. La aplicación permitirá verificar en tiempo real la documentación y capacitación de los conductores, asegurando el cumplimiento de los requisitos de seguridad y normativas vigentes para el transporte de sustancias como nitrógeno líquido, CO₂, hidrógeno, helio, oxígeno medicinal e industrial.
+Esta diseñada específicamente para optimizar la gestión y el control del transporte de carga química en la empresa. La aplicación permitirá verificar en tiempo real la documentación y capacitación de los conductores, asegurando el cumplimiento de los requisitos de seguridad y normativas vigentes para el transporte de sustancias como nitrógeno líquido, CO₂, hidrógeno, helio, oxígeno medicinal e industrial.
 
 
 
