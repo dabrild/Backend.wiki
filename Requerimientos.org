@@ -7,12 +7,12 @@
 | RFC-05| La aplicacion debe mostrar las placas de vehículos disponibles registrada en la base de datos | Diego Gaitan| Estudiante|
 | RFC-06| El conductor debe poder ver el estado de cada vehículo (disponible, en mantenimiento). | Diego Gaitan| Estudiante|
 | RFC-07| Después de que el conductor haya seleccionado el vehículo, la aplicación debe mostrar en la pantalla un check list basado en el tipo de vehículo| Diego Gaitan| Estudiante|
-| RFC-08| El check list debe incluir los siguientes ítems: Manual de fugas y derrames, Botiquín de primeros auxilios, Elementos de protección personal, Detalles de la carga transportada (tipo y cantidad de químico), Documentación vigente del vehiculo| Diego Gaitan| Estudiante|
-| RFC-09| El conductor debe marcar como “completado” o “no aplicable” cada ítem del check list| Diego Gaitan| Estudiante|
-| RFC-10| El sistema debe validar que todos los ítems del check list sean completados correctamente antes de permitir que el conductor proceda con el transporte| Diego Gaitan| Estudiante|
-| RFC-11| Si el conductor no cumple con los requisitos del check list, el sistema debe generar un mensaje de alerta y no permitir la asignación de tareas| Diego Gaitan| Estudiante|
-| RFC-12| El sistema debe mostrar las órdenes de transporte y las rutas asignadas al conductor, especificando los detalles de cada entrega| Diego Gaitan| Estudiante|
-| RFC-13| El conductor debe poder visualizar las direcciones de destino, el tipo de carga y cualquier instrucción adicional asociada a la entrega| Diego Gaitan| Estudiante|
-| RFC-14| El conductor debe tener la opción de registrar el estado de la entrega (por ejemplo, "en camino", "entregado", "cancelado") | Diego Gaitan| Estudiante|
-| RFC-15| Al completar las entregas, el conductor debe registrar el cierre de su jornada laboral dentro de la aplicación) | Diego Gaitan| Estudiante|
-| RFC-16| El usuario administrador de la empresa deben poder acceder a un panel en la aplicacion donde puedan gestionar la flota de vehículos, conductores, y órdenes de transporte | Diego Gaitan| Estudiante|
+| RFC-08| El check list debe incluir los siguientes ítems: Manual de fugas y derrames, Botiquín de primeros auxilios, Elementos de protección personal, Detalles de la carga transportada (tipo y cantidad de químico), Documentación vigente del vehiculo| Duvan Abril| Estudiante|
+| RFC-09| El conductor debe marcar como “completado” o “no aplicable” cada ítem del check list| Duvan Abril| Estudiante|
+| RFC-10| El sistema debe validar que todos los ítems del check list sean completados correctamente antes de permitir que el conductor proceda con el transporte| Duvan Abril| Estudiante|
+| RFC-11| Si el conductor no cumple con los requisitos del check list, el sistema debe generar un mensaje de alerta y no permitir la asignación de tareas| Duvan Abril| Estudiante|
+| RFC-12| El sistema debe mostrar las órdenes de transporte y las rutas asignadas al conductor, especificando los detalles de cada entrega| Duvan Abril| Estudiante|
+| RFC-13| El conductor debe poder visualizar las direcciones de destino, el tipo de carga y cualquier instrucción adicional asociada a la entrega| Duvan Abril| Estudiante|
+| RFC-14| El conductor debe tener la opción de registrar el estado de la entrega (por ejemplo, "en camino", "entregado", "cancelado") | Duvan Abril| Estudiante|
+| RFC-15| Al completar las entregas, el conductor debe registrar el cierre de su jornada laboral dentro de la aplicación) | Duvan Abril| Estudiante|
+| RFC-16| El usuario administrador de la empresa deben poder acceder a un panel en la aplicacion donde puedan gestionar la flota de vehículos, conductores, y órdenes de transporte | Duvan Abril| Estudiante|
