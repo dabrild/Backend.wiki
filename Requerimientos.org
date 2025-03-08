@@ -1,6 +1,6 @@
 | Código| Descripción | Usuario Funcional| Rol|
 |-------------|---------|--------||--------|
-| RFC-01| El sistema debe permitir que los conductores inicien sesión en la aplicación mediante la entrada de su número de cédula y una contraseña. El sistema validará las credenciales ingresadas y permitirá el acceso solo a los usuarios autenticados. En caso de que el conductor ingrese incorrectamente las credenciales, la aplicación debe mostrar un mensaje de error y permitir un nuevo intento de acceso.| Diego Gaitan| Estudiante|
+| RFC-01| El sistema debe permitir que los conductores inicien sesión en la aplicación mediante la entrada de su número de cédula y una contraseña. El sistema validará las credenciales ingresadas y permitirá el acceso solo a los usuarios autenticados. En caso de que el conductor ingrese incorrectamente las credenciales, la aplicación debe mostrar un mensaje de error indicando que los datos ingresados no son válidos y permitir un nuevo intento de acceso.| Diego Gaitan| Estudiante|
 | RFC-04| Después de iniciar sesión en la aplicacion, el conductor puede seleccionar el vehículo, eligiendo la placa correspondiente | Diego Gaitan| Estudiante|
 | RFC-05| La aplicacion debe mostrar las placas de vehículos disponibles registrada en la base de datos | Diego Gaitan| Estudiante|
 | RFC-06| El conductor debe poder ver el estado de cada vehículo (disponible, en mantenimiento). | Diego Gaitan| Estudiante|
