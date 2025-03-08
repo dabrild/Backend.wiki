@@ -1,4 +1,4 @@
-| Código| Descripción | Rol| Usuario Funcional |
+| Código| Descripción | Usuario Funcional| Rol|
 |-------------|---------|--------||--------|
 | RFC-01| Los conductores deben poder iniciar sesión en la aplicación mediante la entrada de su número de cédula y una contraseña| Diego Gaitan| Estudiante|
 | RFC-02| El sistema debe validar las credenciales y permitir el acceso solo a usuarios autenticados con número de cédula y una contraseña| Diego Gaitan| Estudiante|
