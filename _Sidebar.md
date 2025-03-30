@@ -13,9 +13,6 @@ Diseño UML de la solución
 BackLog
 * [Back Log](Back-Log)
 ----
-Sprint 1
+
 * [Dailys](Daylys)
 ----
-Sprint 2
-* [Planning](Plannig)
-* [Dailys](Daylys)
