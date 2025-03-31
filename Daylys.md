@@ -1,6 +1,10 @@
-| HU | Desarrollador | ¿Que Hice?| ¿Que hago? | ¿Que voy hacer?  |  
-|----|----------|-----|----------|----------|
-| HU01 | Registro conductores |  XL   |  X   |     |
-| HU02 | Inicio de sesión |   X  |   X  |     |     |
-| HU03 |Selección de Vehículo |  L   |     |  X   |
+## Dailys Sprint 1
 
+#### Daily 2. Fecha 30-3-2025 7:00 pm
+
+***
+
+|HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
+|-|-|-|-|-|
+|HU-01|Duvan|Preparacion del ambiente| Construir el Rest listar conductores |Configurar base de datos|
+|HU-02|Diego||| |
