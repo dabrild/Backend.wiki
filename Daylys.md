@@ -7,4 +7,4 @@
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
 |HU-01|Duvan|Preparacion del ambiente| Construir el Rest listar conductores |Configurar base de datos|
-|HU-02|Diego||| |
+|HU-03|Diego||| |
