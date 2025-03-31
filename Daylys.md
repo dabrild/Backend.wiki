@@ -1,6 +1,6 @@
 ## Dailys Sprint 1
 
-#### Daily 2. Fecha 30-3-2025 7:00 pm
+#### Daily 1. Fecha 30-3-2025 7:00 pm
 
 ***
 
