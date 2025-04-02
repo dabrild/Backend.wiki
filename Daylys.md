@@ -18,5 +18,5 @@
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
-|HU-01|Duvan|Preparacion del ambiente|  | |
+|HU-01|Duvan|Crear la entidad conductores| Construir el Rest para listar conductores | Configurar el repositorio de conductor |
 |HU-03|Diego|Preparacion del ambiente| | |
