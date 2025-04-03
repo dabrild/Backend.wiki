@@ -7,7 +7,7 @@
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
 |HU-01|Duvan|Crear la entidad conductores| Construir el Rest para listar conductores | Configurar el repositorio de conductor |
-|HU-03|Diego|Preparacion del ambiente| | |
+|HU-03|Diego|Crear la entidad vehículos| Construir el Rest para listar vehículos| Configurar el repositorio de vehículos|
 
 ## Dailys Sprint 1
 
