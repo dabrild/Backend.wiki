@@ -7,7 +7,7 @@
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
 |HU-01|Duvan|Se creo el rest del autenticar conductor| Preparar ambiente para el frontend | Crear la caja de texto para iniciar sesión |
-|HU-02|Diego|| | |
+|HU-02|Diego|Se creo el servicio rest para crear vehículo| Preparar ambiente para el frontend |Crear la configuracion para que el conductor seleccione el vehiculo |
 
 ## Dailys Sprint 1
 
