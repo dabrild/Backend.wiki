@@ -14,5 +14,5 @@ BackLog
 * [Back Log](Back-Log)
 ----
 
-* [Dailys](Dailys)
+* [Dailys](Daylys)
 ----
