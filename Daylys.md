@@ -1,5 +1,16 @@
 ## Dailys Sprint 1
 
+#### Daily 3. Fecha 10-04-2024
+
+***
+
+|HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
+|-|-|-|-|-|
+|HU-01|Duvan|Se creo el rest del autenticar conductor| Preparar ambiente para el frontend | Crear la caja de texto para iniciar sesión |
+|HU-02|Diego|| | |
+
+## Dailys Sprint 1
+
 #### Daily 2. Fecha 01-04-2024
 
 ***
@@ -7,7 +18,7 @@
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
 |HU-01|Duvan|Crear la entidad conductores| Construir el Rest para listar conductores | Configurar el repositorio de conductor |
-|HU-03|Diego|Crear la entidad vehículos| Construir el Rest para listar vehículos| Configurar el repositorio de vehículos|
+|HU-02|Diego|Crear la entidad vehículos| Construir el Rest para listar vehículos| Configurar el repositorio de vehículos|
 
 ## Dailys Sprint 1
 
@@ -18,4 +29,4 @@
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
 |HU-01|Duvan|Preparacion del ambiente| Construir el Rest listar conductores | Configurar base de datos|
-|HU-03|Diego|Preparacion del ambiente| Construir el Rest listar vehiculos| Configurar base de datos|
+|HU-02|Diego|Preparacion del ambiente| Construir el Rest listar vehiculos| Configurar base de datos|
