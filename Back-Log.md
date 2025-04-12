@@ -1,7 +1,7 @@
 | ID | Historia | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | Responsable |
 |----|----------|-----|----------|----------|----------|----------|----------|----------|
 | [HU-01](HU-01)| Registro conductores |  XL   |  X   |     |     |     |     |  Duvan Abril   |        
-| [HU-02](HU-02)|Selección de Vehículo |  L   |  X   |    |     |     |     | Diego Gaitán    |     
+| [HU-02](HU-02)|Listar de Vehículos |  L   |  X   |    |     |     |     | Diego Gaitán    |     
 | [HU-03](HU-03)|Visualización de Check List |  S   |     |  X   |     |     |     | Diego Gaitán    |     
 | [HU-04](HU-04)| Completar Check List |  S   |     |     |   X  |     |     | Duvan Abril    |  
 | [HU-05](HU-05)|Validación de Requisitos del Check List |  S   |     |     |  X   |     |     | Diego Gaitan    |     
