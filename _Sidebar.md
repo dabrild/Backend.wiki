@@ -11,8 +11,8 @@ Diseño UML de la solución
 * [Diseño UML de la solución](Diseño-UML-de-la-solución)
 ----
 BackLog
-* [BackLog](Back-Log)
-* [BackLog Sprint 1](Back-Log-Sprint-1)
+* [Back Log](Back-Log)
+* [Back Log Sprint 1](Back-Log-Sprint-1)
 ----
 
 * [Dailys](Daylys)
