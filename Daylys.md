@@ -18,7 +18,7 @@
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
-|[HU-01](HU-01)|Duvan Abril| |
+|[HU-01](HU-01)|Duvan Abril| | Preparar ambiente para el frontend |En el front crear las cajas del correo in clave para el inicio de sesión|
 |[HU-03](HU-03)|Diego Gaitan |Se creo el rest para la creacion y listado deL Check list y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | |
 
 
