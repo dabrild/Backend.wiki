@@ -8,5 +8,5 @@
 |[HU-06](HU-06)| Órdenes de Transporte |  Como conductor quiero visualizar mis órdenes de transporte y rutas asignadas para que pueda conocer las entregas programadas en mi jornada| Diego Gaitan    |
 |[HU-07](HU-07)| Registro de Estado de Entrega|  Como conductor quiero actualizar el estado de cada entrega para que la empresa pueda hacer seguimiento en tiempo real.|            |
 |[HU-08](HU-08)| Cierre de Jornada| Como conductor quiero registrar el cierre de mi jornada para que la empresa tenga un control de mis actividades diarias          |            |
-|[HU-9](HU-9)|Gestión de Flota y Conductores| Como administrador quiero gestionar los vehículos, conductores y órdenes de transporte para que pueda asegurarme de que la operación funcione correctamente|        |
+|[HU-09](HU-09)|Gestión de Flota y Conductores| Como administrador quiero gestionar los vehículos, conductores y órdenes de transporte para que pueda asegurarme de que la operación funcione correctamente|        |
 
