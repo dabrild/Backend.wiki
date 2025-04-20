@@ -6,8 +6,8 @@
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
-|HU-01|Duvan Abril | |
-|HU-03|Diego Gaitan |Se creo el rest para la creacion y listado de la orden de transporte y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | |
+|[HU-01](HU-01)|Duvan Abril | |
+|[HU-06](HU-06)|Diego Gaitan |Se creo el rest para la creacion y listado de la orden de transporte y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | |
 
 
 ## Dailys Sprint 2
@@ -18,8 +18,8 @@
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
-|HU-01|Duvan Abril| |
-|HU-03|Diego Gaitan |Se creo el rest para la creacion y listado deL Check list y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | |
+|[HU-01](HU-01)|Duvan Abril| |
+|[HU-03](HU-03)|Diego Gaitan |Se creo el rest para la creacion y listado deL Check list y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | |
 
 
 ## Dailys Sprint 1
@@ -30,8 +30,8 @@
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
-|HU-01|Duvan Abril |Se creo el rest del autenticar conductor y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | Crear la caja de texto para iniciar sesión |
-|HU-02|Diego Gaitan |Se creo el servicio rest para crear vehículo y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend |Crear la configuracion para que el conductor seleccione el vehiculo |
+|[HU-01](HU-01)|Duvan Abril |Se creo el rest del autenticar conductor y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | Crear la caja de texto para iniciar sesión |
+|[HU-02](HU-02)|Diego Gaitan |Se creo el servicio rest para crear vehículo y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend |Crear la configuracion para que el conductor seleccione el vehiculo |
 
 ## Dailys Sprint 1
 
@@ -41,8 +41,8 @@
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
-|HU-01|Duvan Abril |Crear la entidad conductores| Construir el Rest para listar conductores | Configurar el repositorio de conductor |
-|HU-02|Diego Gaitan |Crear la entidad vehículos| Construir el Rest para listar vehículos| Configurar el repositorio de vehículos|
+|[HU-01](HU-01)|Duvan Abril |Crear la entidad conductores| Construir el Rest para listar conductores | Configurar el repositorio de conductor |
+|[HU-02](HU-02)|Diego Gaitan |Crear la entidad vehículos| Construir el Rest para listar vehículos| Configurar el repositorio de vehículos|
 
 ## Dailys Sprint 1
 
@@ -52,5 +52,5 @@
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
-|HU-01|Duvan Abril |Preparacion del ambiente| Construir el Rest listar conductores | Configurar base de datos|
-|HU-02|Diego Gaitan |Preparacion del ambiente| Construir el Rest listar vehiculos| Configurar base de datos|
+|[HU-01](HU-01)|Duvan Abril |Preparacion del ambiente| Construir el Rest listar conductores | Configurar base de datos|
+|[HU-02](HU-02)|Diego Gaitan |Preparacion del ambiente| Construir el Rest listar vehiculos| Configurar base de datos|
