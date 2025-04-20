@@ -1,0 +1,5 @@
+* 🗂️ Backlog - Sprint 1
+
+|📅 Duración del Sprint:| 30-03-2025 al 10-04-2025|
+|👨‍💻 Equipo de Desarrollo:| Duvan Abril, Diego Gaitán|
+|🎯 Objetivo: Implementar |autenticación de conductores, entidad y servicios REST de conductores y vehículos.|
