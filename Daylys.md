@@ -1,5 +1,17 @@
 ## Dailys Sprint 2
 
+#### Daily 2. Fecha 23-04-2024
+
+***
+
+|HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
+|-|-|-|-|-|
+|HU-01|Duvan| |
+|HU-03|Diego|Se creo el rest para la creacion y listado de la orden de transporte y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | |
+
+
+## Dailys Sprint 2
+
 #### Daily 1. Fecha 19-04-2024
 
 ***
