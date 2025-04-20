@@ -35,4 +35,7 @@ Beneficios de la Aplicación
 	•	Reducción de riesgos al garantizar que solo conductores capacitados y con documentación vigente operen los vehículos.
 Esta solución permitirá a la empresa mejorar la eficiencia operativa, minimizar riesgos y garantizar el cumplimiento de normativas de seguridad en el transporte de productos químicos.
 
+![portada app transporte quimico](https://github.com/user-attachments/assets/c31fd512-84c0-4c57-8e79-16951effc98b)
+
+
 
