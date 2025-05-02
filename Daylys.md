@@ -1,6 +1,18 @@
 ## Dailys Sprint 2
 
-#### Daily 2. Fecha 23-04-2024
+#### Daily 3. Fecha 02-05-2025
+
+***
+
+|HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
+|-|-|-|-|-|
+|[HU-01](HU-01)|Duvan Abril |  | |
+|[HU-06](HU-06)|Diego Gaitan |  | | |
+
+
+## Dailys Sprint 2
+
+#### Daily 2. Fecha 23-04-2025
 
 ***
 
@@ -12,7 +24,7 @@
 
 ## Dailys Sprint 2
 
-#### Daily 1. Fecha 19-04-2024
+#### Daily 1. Fecha 19-04-2025
 
 ***
 
@@ -24,7 +36,7 @@
 
 ## Dailys Sprint 1
 
-#### Daily 3. Fecha 10-04-2024
+#### Daily 3. Fecha 10-04-2025
 
 ***
 
@@ -35,7 +47,7 @@
 
 ## Dailys Sprint 1
 
-#### Daily 2. Fecha 01-04-2024
+#### Daily 2. Fecha 01-04-2025
 
 ***
 
