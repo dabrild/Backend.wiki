@@ -6,8 +6,8 @@
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
-|[HU-01](HU-01)|Duvan Abril | |
-|[HU-06](HU-06)|Diego Gaitan |Se creo el rest para la creacion y listado de la orden de transporte y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | |
+|[HU-01](HU-01)|Duvan Abril |Se creo el frontend del inicio de sesión |Creando el registro del conductora | Configuración para que el conductor seleccione el vehiculo|
+|[HU-06](HU-06)|Diego Gaitan |Se creo el rest para la creacion y listado de la orden de transporte y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | Crear el checklist del vehiculo |
 
 
 ## Dailys Sprint 2
@@ -18,7 +18,7 @@
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
 |-|-|-|-|-|
-|[HU-01](HU-01)|Duvan Abril| | Preparar ambiente para el frontend |En el front crear las cajas del correo in clave para el inicio de sesión|
+|[HU-01](HU-01)|Duvan Abril|Se realizo las pruebas de los servicios rest del backend | Preparar ambiente para el frontend |En el front crear las cajas del correo y clave para el inicio de sesión|
 |[HU-03](HU-03)|Diego Gaitan |Se creo el rest para la creacion y listado deL Check list y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | |
 
 
