@@ -4,10 +4,10 @@
 
 ***
 
-|HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Qué voy a hacer?|
+|HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
 |-|-|-|-|-|
-|[HU-01](HU-01)|Duvan Abril |  | |
-|[HU-06](HU-06)|Diego Gaitan |  | | |
+|[HU-01](HU-01)|Duvan Abril | Realice la pantalla de inicio de sesión y registro de conductores | Listado del los vehículos |NO|
+|[HU-06](HU-06)|Diego Gaitan |Configuración del entorno de vehículos  | Checlist del vehículo | NO|
 
 
 ## Dailys Sprint 2
