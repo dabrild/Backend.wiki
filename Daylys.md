@@ -7,7 +7,7 @@
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
 |-|-|-|-|-|
 |[HU-01](HU-01)|Duvan Abril | Se mejoro la el diseño de las pantallas de inicio de sesión y registro de conductor | Configurar la relación entre conductores y vehiculos en el backend  |No|
-|[HU-06](HU-06)|Diego Gaitan | |  | |
+|[HU-06](HU-06)|Diego Gaitan | Realice la pantalla donde se muestra el listado de vehículos | Realizar la pantalla del checklist | no |
 
 
 ## Dailys Sprint 2
