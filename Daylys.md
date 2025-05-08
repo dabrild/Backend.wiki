@@ -1,5 +1,17 @@
 ## Dailys Sprint 2
 
+#### Daily 4. Fecha 07-05-2025
+
+***
+
+|HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
+|-|-|-|-|-|
+|[HU-01](HU-01)|Duvan Abril | Se mejoro la el diseño de las pantallas de inicio de sesión y registro de conductor | Configurar la relación entre conductores y vehiculos en el backend  |No|
+|[HU-06](HU-06)|Diego Gaitan | |  | |
+
+
+## Dailys Sprint 2
+
 #### Daily 3. Fecha 02-05-2025
 
 ***
@@ -7,7 +19,7 @@
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
 |-|-|-|-|-|
 |[HU-01](HU-01)|Duvan Abril | Realice la pantalla de inicio de sesión y registro de conductores | Listado del los vehículos |NO|
-|[HU-06](HU-06)|Diego Gaitan |Configuración del entorno de vehículos  | Checlist del vehículo | NO|
+|[HU-06](HU-06)|Diego Gaitan |Configuración del entorno de vehículos  | Checklist del vehículo | NO|
 
 
 ## Dailys Sprint 2
