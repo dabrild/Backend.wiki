@@ -1,3 +1,15 @@
+## Dailys Sprint 3
+
+#### Daily 1. Fecha 14-05-2025
+
+***
+
+|HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
+|-|-|-|-|-|
+|[HU-01](HU-01)|Duvan Abril |  |  ||
+|[HU-06](HU-06)|Diego Gaitan |  |  |  |
+
+
 ## Dailys Sprint 2
 
 #### Daily 4. Fecha 07-05-2025
