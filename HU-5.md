@@ -1,14 +1,12 @@
 | Identificador|  HU 05|
 |-------------|---------|
-|Nombre | Validación de Requisitos del Check List |
-|Descripciòn| Como sistema, quiero verificar que el conductor haya completado todos los ítems obligatorios del check list para determinar si está apto para operar el vehículo.|
-|Criterios de Aceptación|1. El sistema debe identificar claramente cuáles ítems del check list son obligatorios y cuáles son opcionales.|
-|                       |2. Los ítems obligatorios deben estar visualmente diferenciados (por ejemplo, con un asterisco o etiqueta).|
-|                       |3. Para que el conductor sea considerado apto, todos los ítems obligatorios deben estar marcados como "completado".|
-|                       |4. Los ítems marcados como "no aplicable" en elementos obligatorios deben requerir una justificación por parte del conductor.|
-|                         |5. El sistema debe mostrar un mensaje de confirmación cuando todos los requisitos obligatorios hayan sido cumplidos.|
-|                         |6. En caso de no cumplir con todos los ítems obligatorios, el sistema debe mostrar un mensaje claro indicando cuáles quedaron pendientes.|
-|                         |7. El sistema debe generar un registro de la validación realizada, incluyendo fecha, hora y resultado.|
-|                         |8. El conductor debe recibir una notificación visual del resultado (apto/no apto) al finalizar la validación.|
+|Nombre | Registro de Vehículos |
+|Descripciòn| Como conductor, quiero registrar un vehículo en el sistema, para poder asociarlo a mis futuras asignaciones y procesos de transporte.|
+|Criterios de Aceptación|1. El sistema debe permitir ingresar los datos obligatorios del vehículo (placa, tipo, marca, modelo, capacidad de carga, y año).|
+|                       |2. El sistema debe validar que la placa no esté registrada previamente.|
+|                       |3. El formulario debe contar con validaciones de formato para cada campo (por ejemplo, placa en formato válido, año numérico).|
+|                       |4. En caso de errores, el sistema debe mostrar mensajes claros indicando qué campos deben corregirse.|
+|                         |5. Al completar el registro exitosamente, el sistema debe mostrar un mensaje de confirmación.|
+|                         |6. El conductor debe poder visualizar el vehículo registrado en su perfil o lista de vehículos asociados.|
 |Mockups| |
 |Autor|Diego Gaitan|
