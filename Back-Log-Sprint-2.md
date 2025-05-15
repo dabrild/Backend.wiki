@@ -1,4 +1,4 @@
-# 🗂️ Backlog - Sprint 1
+# 🗂️ Backlog - Sprint 2
 
 |Duración del Sprint| 23-04-2025 al 30-05-2025|
 |-------------|---------|
