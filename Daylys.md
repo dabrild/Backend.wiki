@@ -6,8 +6,8 @@
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
 |-|-|-|-|-|
-|[HU-01](HU-01)|Duvan Abril |  |  ||
-|[HU-06](HU-06)|Diego Gaitan |  |  |  |
+|[HU-05](HU-05)|Duvan Abril |Se realizo la configuración de la relaciones entre conductor y vehiculo   | creacion de la pantalla para el registro de vehiculos | No|
+|[HU-06](HU-06)|Diego Gaitan | Se realizo la pantalla donde se muestra el listado de vehículos | Se converso para las próximas HU que se van hacer | No |
 
 
 ## Dailys Sprint 2
