@@ -1,12 +1,24 @@
 ## Dailys Sprint 3
 
+#### Daily 2. Fecha 16-05-2025
+
+***
+
+|HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
+|-|-|-|-|-|
+|[HU-05](HU-05)|Duvan Abril |Se creo un menu después del inicio de sesion  | Creación de la pantalla para el registro de vehiculos | No|
+|[HU-06](HU-06)|Diego Gaitan | |  | No |
+
+
+## Dailys Sprint 3
+
 #### Daily 1. Fecha 14-05-2025
 
 ***
 
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
 |-|-|-|-|-|
-|[HU-05](HU-05)|Duvan Abril |Se realizo la configuración de la relaciones entre conductor y vehículo   | Creación de la pantalla para el registro de vehiculos | No|
+|[HU-05](HU-05)|Duvan Abril |Se realizo la configuración de la relaciones entre conductor y vehículo   | Creación de la pantalla para un menu | No|
 |[HU-06](HU-06)|Diego Gaitan | Se realizo la pantalla donde se muestra el listado de vehículos | Creación del listado de ordenes | No |
 
 
