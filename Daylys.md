@@ -1,5 +1,17 @@
 ## Dailys Sprint 3
 
+#### Daily 3. Fecha 21-05-2025
+
+***
+
+|HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
+|-|-|-|-|-|
+|[HU-05](HU-05)|Duvan Abril | Se creo el menú de la aplicación  | Se esta configurando en el front para que el conductor seleccione un vehículo | No|
+|[HU-06](HU-06)|Diego Gaitán | |  | No |
+
+
+## Dailys Sprint 3
+
 #### Daily 2. Fecha 16-05-2025
 
 ***
