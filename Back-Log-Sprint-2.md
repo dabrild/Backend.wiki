@@ -1,6 +1,6 @@
 # 🗂️ Backlog - Sprint 2
 
-|Duración del Sprint| 23-04-2025 al 30-05-2025|
+|Duración del Sprint| 23-04-2025 al 16-05-2025|
 |-------------|---------|
 |Equipo de Desarrollo| Duvan Abril, Diego Gaitán|
 |Objetivo: |Implementar el frontend del inicio de sesión, registro de conductores y el listado de vehículos|
