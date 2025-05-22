@@ -11,4 +11,5 @@
 |-------------|---------|--------|--------|
 |[HU-05](HU-05)| Registro de Vehículos | Como conductor, quiero registrar un vehículo en el sistema, para poder asociarlo a mis futuras asignaciones y procesos de transporte.           | Duvan Abril|
 |[HU-06](HU-06)|Órdenes de Transporte| Como conductor quiero visualizar mis órdenes de transporte y rutas asignadas para que pueda conocer las entregas programadas en mi jornada real.|Diego Gaitan|
+|[HU-10](HU-10)|Menu principal| CComo conductor, quiero visualizar un menú principal con accesos directos a las funcionalidades disponibles (registro de jornada, checklist, vehículos, órdenes de transporte, cierre de jornada, etc.), para poder navegar fácilmente por la aplicación y acceder rápidamente a mis tareas diarias.|Duvan Abril|
 
