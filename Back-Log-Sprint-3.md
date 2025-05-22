@@ -3,7 +3,7 @@
 |Duración del Sprint| 9-05-2025 al 30-05-2025|
 |-------------|---------|
 |Equipo de Desarrollo| Duvan Abril, Diego Gaitán|
-|Objetivo: |Crear el registro de vehículos y el registro de estado de entrega|
+|Objetivo: |Crear el registro de vehículos, el menu principal y el registro de estado de entrega|
 
 # 🔢 Historias de Usuario
 
