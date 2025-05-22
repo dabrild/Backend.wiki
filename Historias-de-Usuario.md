@@ -9,5 +9,5 @@
 |[HU-07](HU-07)| Registro de Estado de Entrega|  Como conductor quiero actualizar el estado de cada entrega para que la empresa pueda hacer seguimiento en tiempo real.|            |
 |[HU-08](HU-08)| Cierre de Jornada| Como conductor quiero registrar el cierre de mi jornada para que la empresa tenga un control de mis actividades diarias          |            |
 |[HU-09](HU-09)|Gestión de Flota y Conductores| Como administrador quiero gestionar los vehículos, conductores y órdenes de transporte para que pueda asegurarme de que la operación funcione correctamente|        |
-|[HU-10](HU-10)|Menu pprincipal| Como conductor, quiero visualizar un menú principal con accesos directos a las funcionalidades disponibles (registro de jornada, checklist, vehículos, órdenes de transporte, cierre de jornada, etc.), para poder navegar fácilmente por la aplicación y acceder rápidamente a mis tareas diarias.| Duvan Abril       |
+|[HU-10](HU-10)|Menu principal| Como conductor, quiero visualizar un menú principal con accesos directos a las funcionalidades disponibles (registro de jornada, checklist, vehículos, órdenes de transporte, cierre de jornada, etc.), para poder navegar fácilmente por la aplicación y acceder rápidamente a mis tareas diarias.| Duvan Abril       |
 
