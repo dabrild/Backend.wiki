@@ -10,3 +10,6 @@
 | [HU-08](HU-08)| Cierre de Jornada |  S   |     |     |     |     |    X | Duvan Abril    |
 | [HU-09](HU-09)| Gestión de Flota y Conductores |  L   |     |     |     |     |  X   | Diego Gaitan    | 
 | [HU-10](HU-10)| Menu Principal |  L   |     |     |   X  |     |    | Duvan Abril  |       
+
+
+* PHU (Puntos Historia Usuario) Cálculo tiempo para historia de usuario pivote
