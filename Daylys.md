@@ -67,7 +67,7 @@
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
 |-|-|-|-|-|
 |[HU-01](HU-01)|Duvan Abril |Se creo el frontend del inicio de sesión |Creando el registro del conductora | NO |
-|[HU-06](HU-06)|Diego Gaitan |Se creo el rest para la creacion y listado de la orden de transporte y se realizaron pruebas de la API con postman y talent| Preparar ambiente para el frontend | NO |
+|[HU-06](HU-06)|Diego Gaitan |Se creo el rest para la creacion y listado de la orden de transporte y se realizaron pruebas de la API con postman y talent| Preparar ambiente frontend; crear checklist del vehículo | NO |
 
 
 ## Dailys Sprint 2
