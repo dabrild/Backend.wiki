@@ -31,7 +31,7 @@
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
 |-|-|-|-|-|
 |[HU-05](HU-05)|Duvan Abril |Se realizo la configuración de la relaciones entre conductor y vehículo   | Creación de la pantalla para un menu | No|
-|[HU-06](HU-06)|Diego Gaitan | Se realizo la pantalla donde se muestra el listado de vehículos | Creación del listado de ordenes | No |
+|[HU-06](HU-06)|Diego Gaitan | Se realizo la pantalla donde se muestra el checklist | Creación del listado de ordenes | No |
 
 
 ## Dailys Sprint 2
