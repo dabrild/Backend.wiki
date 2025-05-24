@@ -19,7 +19,7 @@
 |HU | Desarrollador | ¿Qué hice? | ¿Qué hago? | ¿Tengo bloqueantes?|
 |-|-|-|-|-|
 |[HU-05](HU-05)|Duvan Abril |Se creo un menu después del inicio de sesion  | Creación de la pantalla para el registro de vehiculos | No|
-|[HU-06](HU-06)|Diego Gaitan | |  | No |
+|[HU-06](HU-06)|Diego Gaitan |se creo la funcion donde el usuario pueda cancelar la reserva y seleccionar otro vehiculo, adicional a esto cada vez que seleccione un vehiculo se van a deshabilitar los otros disponibles ya que solo puede seleccionar un vehiculo |  | No |
 
 
 ## Dailys Sprint 3
