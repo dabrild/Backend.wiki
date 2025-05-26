@@ -13,3 +13,6 @@
 
 
 * PHU (Puntos Historia Usuario) Cálculo tiempo para historia de usuario pivote
+
+## Actividades
+A continuación se detallan las actividades necesarias para completar la historia de usuario pivote.
