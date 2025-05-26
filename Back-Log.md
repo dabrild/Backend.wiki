@@ -16,3 +16,17 @@
 
 ## Actividades
 A continuación se detallan las actividades necesarias para completar la historia de usuario pivote.
+
+| ID    | Titulo                  | Complejidad | Horas |
+|-------|-------------------------|-------------|-------|
+| HU01  | Registro de Conductores | XL          | 51    |
+
+| ID | Descripción                                                         | Horas  |
+| -- | ------------------------------------------------------------------- | ------ |
+| 1  | Diseño de la interfaz de registro                                   | 15     |
+| 2  | Validación de campos (cédula, nombre, apellido, correo, teléfono)   | 10     |
+| 3  | Implementación de lógica de registro y verificación de correo único | 8      |
+| 4  | Conexión con la base de datos y almacenamiento de la información    | 7      |
+| 5  | Diseño responsivo y accesibilidad                                   | 5      |
+| 6  | Pruebas funcionales y ajustes finales                               | 6      |
+|    | **Total de horas**                                                  | **51** |
